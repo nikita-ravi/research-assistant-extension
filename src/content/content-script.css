@@ -1,0 +1,11 @@
+/* Additional styles for content script if needed */
+
+.research-highlight {
+  background-color: #fef08a;
+  transition: background-color 0.3s ease;
+}
+
+.research-highlight-permanent {
+  background-color: #fef08a;
+  border-bottom: 2px solid #eab308;
+}

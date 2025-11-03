@@ -1,0 +1,23 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="128" height="128" rx="24" fill="#3B82F6"/>
+
+  <!-- Book/Library Icon -->
+  <g transform="translate(24, 32)">
+    <!-- Book pages -->
+    <rect x="10" y="0" width="50" height="64" rx="4" fill="#FFFFFF" opacity="0.9"/>
+    <rect x="20" y="0" width="50" height="64" rx="4" fill="#FFFFFF"/>
+
+    <!-- Bookmark -->
+    <path d="M 45 0 L 45 24 L 50 20 L 55 24 L 55 0" fill="#EF4444"/>
+
+    <!-- Lines on page -->
+    <line x1="28" y1="16" x2="62" y2="16" stroke="#3B82F6" stroke-width="2" opacity="0.6"/>
+    <line x1="28" y1="24" x2="62" y2="24" stroke="#3B82F6" stroke-width="2" opacity="0.6"/>
+    <line x1="28" y1="32" x2="56" y2="32" stroke="#3B82F6" stroke-width="2" opacity="0.6"/>
+
+    <!-- Checkmark overlay -->
+    <circle cx="56" cy="48" r="12" fill="#10B981"/>
+    <path d="M 51 48 L 54 51 L 61 44" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
